@@ -1,0 +1,150 @@
+{
+  "version": "1.2.0",
+  "schema": 9,
+  "unit_tests": {
+    "passed": 151,
+    "seconds": 37.1
+  },
+  "lint": "passed",
+  "format": "passed",
+  "installer": {
+    "installer": true,
+    "installed_startup": true,
+    "installed_ai": {
+      "ok": true,
+      "seconds": 6.66,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Install Test",
+              "instrument": "piano"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    "uninstall": true,
+    "userdata_preserved": true,
+    "registry_cleaned": true
+  },
+  "source_model_checks": [
+    {
+      "prompt": "Register a piano student called Clara Dupont with a lesson fee of EUR 25.",
+      "seconds": 6.16,
+      "proposal": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Clara Dupont",
+              "instrument": "piano",
+              "lesson_fee": "25.00",
+              "fee_currency": "EUR"
+            }
+          }
+        ],
+        "clarification": ""
+      },
+      "preview_valid": true
+    },
+    {
+      "prompt": "Could you give me the attendance and payment history for Emma Lee?",
+      "seconds": 1.14,
+      "proposal": {
+        "actions": [
+          {
+            "tool": "student_insight",
+            "args": {
+              "student_id": 1
+            }
+          }
+        ],
+        "clarification": ""
+      },
+      "preview_valid": true
+    },
+    {
+      "prompt": "Register students: Iris Cole; Leo Martin; Maya Reed.",
+      "seconds": 10.69,
+      "proposal": {
+        "actions": [
+          {
+            "tool": "register_students",
+            "args": {
+              "students": [
+                {
+                  "name": "Iris Cole"
+                },
+                {
+                  "name": "Leo Martin"
+                },
+                {
+                  "name": "Maya Reed"
+                }
+              ]
+            }
+          }
+        ],
+        "clarification": ""
+      },
+      "preview_valid": true
+    }
+  ],
+  "gift_ledger_upgrade": {
+    "old_codes_preserved": 6,
+    "added_codes": 6,
+    "redemption_history_preserved": true
+  },
+  "readonly_chat_errors": "handled for viewer and expired subscription",
+  "oversized_model_requests": "rejected with intake guidance, never silently truncated",
+  "standalone_ai": {
+    "ok": true,
+    "seconds": 6.84,
+    "result": {
+      "actions": [
+        {
+          "tool": "create_student",
+          "args": {
+            "name": "Install Test",
+            "instrument": "piano"
+          }
+        }
+      ],
+      "clarification": ""
+    }
+  },
+  "standalone_entry": {
+    "ok": true,
+    "wizard": true,
+    "pin_login": true,
+    "invalid_pin_feedback": true,
+    "imports": true,
+    "xlsx": true,
+    "readonly_backup": true,
+    "branding": true,
+    "core_pages": true,
+    "chat_group_registration": true,
+    "grounded_student_facts": true,
+    "membership_quote": true
+  },
+  "standalone_publisher": {
+    "four_periods_verified": true,
+    "second_academy_rejected": true,
+    "original_signing_key_preserved": true,
+    "original_redemption_history_preserved": true
+  },
+  "actual_new_coupon_ui": {
+    "codes_checked": 6,
+    "total_zero": true,
+    "periods": [
+      1,
+      12
+    ],
+    "duration_change_clears_discount": true,
+    "live_codes_consumed": 0
+  },
+  "application_sha256": "a638639177d77c4cabcf6e65965fa8c02eca9f92717b163806e2536af230d98a"
+}

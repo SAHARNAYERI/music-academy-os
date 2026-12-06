@@ -1,0 +1,69 @@
+{
+  "version": "1.1.0",
+  "schema": 9,
+  "unit_tests": {
+    "passed": 124,
+    "seconds": 37.93
+  },
+  "lint": "passed",
+  "format": "passed",
+  "upgrade": {
+    "original_schema": 8,
+    "upgraded_schema": 9,
+    "counts_preserved": true,
+    "integrity": "ok",
+    "foreign_keys": "ok",
+    "original_opened_read_only": true
+  },
+  "installer": {
+    "installer": true,
+    "installed_startup": true,
+    "installed_ai": {
+      "ok": true,
+      "seconds": 6.36,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Install Test",
+              "instrument": "piano"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    "uninstall": true,
+    "userdata_preserved": true,
+    "registry_cleaned": true
+  },
+  "standalone_ai": {
+    "ok": true,
+    "seconds": 6.36,
+    "result": {
+      "actions": [
+        {
+          "tool": "create_student",
+          "args": {
+            "name": "Install Test",
+            "instrument": "piano"
+          }
+        }
+      ],
+      "clarification": ""
+    }
+  },
+  "standalone_entry": {
+    "ok": true,
+    "wizard": true,
+    "pin_login": true,
+    "invalid_pin_feedback": true,
+    "imports": true,
+    "xlsx": true,
+    "readonly_backup": true,
+    "branding": true,
+    "core_pages": true
+  },
+  "application_sha256": "fd1e2744812186ca2cf9258f63680ecf506f2b9acb6628a003f1c2dc61e0ef65"
+}

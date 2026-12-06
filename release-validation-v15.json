@@ -1,0 +1,31 @@
+{
+  "version": "1.5.0",
+  "date": "2026-10-07",
+  "platform": "Windows 11 x64",
+  "unit_tests": {
+    "passed": 199,
+    "seconds": 34.07
+  },
+  "lint": true,
+  "format": true,
+  "real_copilot_ui": {
+    "ok": true,
+    "real_model_ui_delivery": true,
+    "review_before_commit": true,
+    "exact_name": true,
+    "exact_fee": true,
+    "animation_lifecycle": true,
+    "read_shortcut_without_model": true,
+    "seconds": 7.97
+  },
+  "native_visual_review": [
+    "1366x768",
+    "native dialogs"
+  ],
+  "limitations": [
+    "Single Windows machine, not a clean VM",
+    "Small-model scenario sample does not establish general accuracy",
+    "Unsigned installer",
+    "No MoneyGuard consumer contract supplied"
+  ]
+}

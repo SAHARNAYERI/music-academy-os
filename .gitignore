@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.sqlite3*
+*.log
+build/
+dist/
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/

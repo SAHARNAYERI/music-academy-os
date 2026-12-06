@@ -1,0 +1,120 @@
+{
+  "tested_on": "2026-10-06",
+  "hardware": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "ram_gib": 15.63,
+    "server_peak_working_set_mib": 1871.1,
+    "server_commit_mib": 964.8,
+    "seconds": 4.25,
+    "missing_name_response": {
+      "actions": [],
+      "clarification": "Please provide the exact name of the person to register."
+    }
+  },
+  "real_model_requests": [
+    {
+      "prompt": "Please register a new piano student called Clara Dupont. Her email is clara@example.com.",
+      "seconds": 4.59,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Clara Dupont",
+              "instrument": "piano",
+              "email": "clara@example.com"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    {
+      "prompt": "Inscris un nouvel élève nommé Louis Martin, il joue du violon.",
+      "seconds": 1.81,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Louis Martin",
+              "instrument": "violon"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    {
+      "prompt": "لطفا هنرجوی جدید به نام سارا احمدی برای پیانو ثبت کن",
+      "seconds": 1.53,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "سارا احمدی",
+              "instrument": "پیانو",
+              "teacher_id": null
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    {
+      "prompt": "How many upcoming sessions does Emma Lee have?",
+      "seconds": 1.08,
+      "result": {
+        "actions": [
+          {
+            "tool": "session_summary",
+            "args": {
+              "student_id": 1
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    {
+      "prompt": "Cancel two upcoming sessions for Emma Lee from 2026-10-07 because she is travelling.",
+      "seconds": 2.94,
+      "result": {
+        "actions": [
+          {
+            "tool": "cancel_sessions",
+            "args": {
+              "student_id": 1,
+              "count": 2,
+              "from_date": "2026-10-07",
+              "reason": "Emma Lee is travelling"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    }
+  ],
+  "notes": [
+    "Fictional academy and controlled prompts only; not a broad accuracy benchmark.",
+    "All proposals require exact preview and explicit apply.",
+    "Source quick commands bypass the model for supported phrases."
+  ],
+  "frozen_executable_check": {
+    "ok": true,
+    "seconds": 5.58,
+    "result": {
+      "actions": [
+        {
+          "tool": "create_student",
+          "args": {
+            "name": "Install Test",
+            "instrument": "piano"
+          }
+        }
+      ],
+      "clarification": ""
+    }
+  }
+}

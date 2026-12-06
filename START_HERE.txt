@@ -1,0 +1,10 @@
+Music Academy OS 1.13.0 - Operations Copilot
+
+Back up and close the old app before upgrading. Run MusicAcademyOS.exe after installation.
+Existing academy records, passwords and signed licenses remain. Schema is still 14.
+Ctrl+J opens Copilot. Ctrl+1 opens Today - Conductor; Ctrl+2 opens Schedule.
+Read COPILOT_GUIDE_FA.md / COPILOT_GUIDE_EN.md for commands, review and model limits.
+The installer includes Python, Qt, the Qwen3.5-2B model and its local CPU runtime.
+No separate model installation, API subscription or cloud upload is required.
+Free-form model outputs can be wrong. Review changes before confirming.
+The local domain instructions/examples are not a weight fine-tune.

@@ -1,0 +1,20 @@
+# Tested Windows / Python 3.12 environment, including transitive dependencies.
+Babel==2.18.0
+colorama==0.4.6
+iniconfig==2.3.0
+packaging==26.3
+pluggy==1.6.0
+pycountry==26.2.16
+Pygments==2.21.0
+PySide6==6.11.2
+PySide6_Addons==6.11.2
+PySide6_Essentials==6.11.2
+pytest==9.1.1
+ruff==0.16.10
+shiboken6==6.11.2
+tzdata==2026.5
+cryptography==50.0.1
+cffi==2.1.1
+pycparser==3.0
+openpyxl==3.1.5
+et_xmlfile==2.0.0

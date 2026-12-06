@@ -1,0 +1,63 @@
+{
+  "version": "1.10.0",
+  "date": "2026-10-08",
+  "platform": "Windows 11 x64",
+  "unit_tests": {
+    "passed": 254,
+    "seconds": 38.38
+  },
+  "lint": true,
+  "format": true,
+  "performance": {
+    "profiles": 1000,
+    "inspection_seconds": 0.027,
+    "commit_seconds": 0.025,
+    "suggestions_seconds": 0.009,
+    "dashboard_refresh_seconds": 0.018,
+    "scope": "One Windows machine; isolated synthetic profiles plus demo schedule"
+  },
+  "real_copilot_ui": {
+    "ok": true,
+    "real_model_ui_delivery": true,
+    "review_before_commit": true,
+    "exact_name": true,
+    "exact_fee": true,
+    "animation_lifecycle": true,
+    "read_shortcut_without_model": true,
+    "seconds": 8.06
+  },
+  "native_visual_review": [
+    "1366x768 scrollable checkout",
+    "native class outcome and Trash dialogs in dark/light"
+  ],
+  "limitations": [
+    "Single Windows machine, not a clean VM",
+    "Small-model scenario sample does not establish general accuracy",
+    "Unsigned installer",
+    "No MoneyGuard consumer contract supplied"
+  ],
+  "installer": {
+    "installer": true,
+    "installed_startup": true,
+    "installed_ai": {
+      "ok": true,
+      "seconds": 6.55,
+      "result": {
+        "actions": [
+          {
+            "tool": "create_student",
+            "args": {
+              "name": "Install Test",
+              "instrument": "piano"
+            }
+          }
+        ],
+        "clarification": ""
+      }
+    },
+    "uninstall": true,
+    "userdata_preserved": true,
+    "registry_cleaned": true,
+    "desktop_shortcut_created_and_removed": true
+  }
+}

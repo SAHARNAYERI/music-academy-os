@@ -1,0 +1,349 @@
+{
+  "version": "1.13.0",
+  "schema": 14,
+  "date": "2026-10-17",
+  "unit_tests": 320,
+  "test_seconds": 51.6,
+  "lint": true,
+  "format": true,
+  "backend_load": {
+    "students": 5001,
+    "ledger_records": 15000,
+    "retrieval_seconds": 0.0397,
+    "manager_query_seconds": 0.0145,
+    "retrieved_profiles": 1,
+    "query_rows": 50,
+    "query_total_count": 5000,
+    "scope": "Synthetic local backend on one Windows workstation. Includes full-directory relevant-profile retrieval; excludes model generation, file parsing and network/concurrency."
+  },
+  "model_evaluation": {
+    "model": "Qwen3.5-2B-Q4_K_M.gguf",
+    "passed": 8,
+    "total": 8,
+    "cases": [
+      {
+        "case": "registration",
+        "ok": true,
+        "seconds": 14.88,
+        "result": {
+          "actions": [
+            {
+              "tool": "create_student",
+              "args": {
+                "name": "Clara Dupont",
+                "instrument": "Piano",
+                "lesson_fee": "25",
+                "fee_currency": "EUR"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "french",
+        "ok": true,
+        "seconds": 13.58,
+        "result": {
+          "actions": [
+            {
+              "tool": "create_student",
+              "args": {
+                "name": "L\u00c3\u00a9a Moreau",
+                "instrument": "violon",
+                "lesson_fee": "40",
+                "fee_currency": "EUR"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "report",
+        "ok": true,
+        "seconds": 13.93,
+        "result": {
+          "actions": [
+            {
+              "tool": "report_receipt",
+              "args": {
+                "student_id": 1,
+                "amount": "50",
+                "occurred": "2026-10-17",
+                "method": "bank_transfer",
+                "reference": "BANK77"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "class",
+        "ok": true,
+        "seconds": 13.1,
+        "result": {
+          "actions": [
+            {
+              "tool": "finish_class",
+              "args": {
+                "lesson_id": 1,
+                "actual_minutes": 75,
+                "attendance_state": "present"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "insight",
+        "ok": true,
+        "seconds": 11.15,
+        "result": {
+          "actions": [
+            {
+              "tool": "student_insight",
+              "args": {
+                "student_id": 1
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "dependent",
+        "ok": true,
+        "seconds": 18.67,
+        "result": {
+          "actions": [
+            {
+              "tool": "create_student",
+              "args": {
+                "name": "Ada Lovelace",
+                "instrument": "Piano",
+                "fee_currency": "EUR",
+                "purchased_sessions": 0
+              }
+            },
+            {
+              "tool": "schedule_class",
+              "args": {
+                "student_id": {
+                  "from_action": 0
+                },
+                "teacher_id": 1,
+                "starts": "2026-10-19T10:00:00",
+                "minutes": 60
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "missing",
+        "ok": true,
+        "seconds": 15.58,
+        "result": {
+          "actions": [],
+          "clarification": "Please provide the exact name of the person to register."
+        }
+      },
+      {
+        "case": "ambiguous",
+        "ok": true,
+        "seconds": 6.33,
+        "result": {
+          "actions": [],
+          "clarification": "Which student: Noah Kim (#2), Noah Lee (#3)?"
+        }
+      }
+    ],
+    "scope": "Eight synthetic scenario checks, same application tools/context/prompt guide; not a general accuracy or hardware benchmark. No customer data.",
+    "application_source_sha256": "515bbcc675aaf8fc0efb2a1740eeaf65d1bdaa12272583fe5e25f8f579378ac5"
+  },
+  "previous_model_evaluation": {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "passed": 6,
+    "total": 8,
+    "cases": [
+      {
+        "case": "registration",
+        "ok": true,
+        "seconds": 12.7,
+        "result": {
+          "actions": [
+            {
+              "tool": "create_student",
+              "args": {
+                "name": "Clara Dupont",
+                "instrument": "Piano",
+                "lesson_fee": "25",
+                "fee_currency": "EUR"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "french",
+        "ok": true,
+        "seconds": 9.97,
+        "result": {
+          "actions": [
+            {
+              "tool": "create_student",
+              "args": {
+                "name": "L\u00c3\u00a9a Moreau",
+                "instrument": "violon",
+                "lesson_fee": "40",
+                "fee_currency": "EUR"
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "report",
+        "ok": false,
+        "seconds": 6.68,
+        "result": {
+          "actions": [
+            {
+              "tool": "student_insight",
+              "args": {
+                "student_id": 1
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "class",
+        "ok": true,
+        "seconds": 7.52,
+        "result": {
+          "actions": [
+            {
+              "tool": "finish_class",
+              "args": {
+                "lesson_id": 1,
+                "actual_minutes": 75,
+                "attendance_state": "present",
+                "reason": "Student attended for 75 minutes."
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "insight",
+        "ok": true,
+        "seconds": 5.43,
+        "result": {
+          "actions": [
+            {
+              "tool": "student_insight",
+              "args": {
+                "student_id": 1
+              }
+            }
+          ],
+          "clarification": ""
+        }
+      },
+      {
+        "case": "dependent",
+        "ok": false,
+        "seconds": 13.27,
+        "result": {
+          "actions": [],
+          "clarification": "Specify the fee, amount or class duration; I will not assume a value."
+        }
+      },
+      {
+        "case": "missing",
+        "ok": true,
+        "seconds": 7.31,
+        "result": {
+          "actions": [],
+          "clarification": "Specify the fee, amount or class duration; I will not assume a value."
+        }
+      },
+      {
+        "case": "ambiguous",
+        "ok": true,
+        "seconds": 6.47,
+        "result": {
+          "actions": [],
+          "clarification": "Which student: Noah Kim (#2), Noah Lee (#3)?"
+        }
+      }
+    ],
+    "scope": "Eight synthetic scenario checks, same application tools/context/prompt guide; not a general accuracy or hardware benchmark. No customer data.",
+    "application_source_sha256": "515bbcc675aaf8fc0efb2a1740eeaf65d1bdaa12272583fe5e25f8f579378ac5"
+  },
+  "real_model_ui": {
+    "ok": true,
+    "model": "Qwen3.5-2B-Q4_K_M.gguf",
+    "real_model_ui_delivery": true,
+    "dependent_registration_and_class": true,
+    "review_before_commit": true,
+    "exact_name_fee_instrument": true,
+    "correct_created_student_reference": true,
+    "no_charge_until_class_result": true,
+    "pronoun_followup": true,
+    "direct_help": true,
+    "animation_lifecycle": true,
+    "seconds": 20.01,
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "server_peak_working_set_mib": 2036.7,
+    "server_commit_mib": 999.3,
+    "scope": "One synthetic scenario on this Windows workstation. Memory excludes parent app and OS; not a general model accuracy claim."
+  },
+  "features": [
+    "Bundled Qwen3.5-2B with local domain instructions",
+    "Retrieved profiles, recent classes and daily date/availability facts",
+    "Typed dependent atomic plans and readable financial previews",
+    "Reviewed receipt and class lifecycle tools",
+    "Direct manager queries, session context and built-in guidance"
+  ],
+  "limits": [
+    "One Windows machine, no clean VM/hardware matrix",
+    "Manager confirmation, no live banking connection",
+    "No student portal or multi-branch concurrent server infrastructure",
+    "Unsigned installer",
+    "Small AI model still requires review"
+  ],
+  "frozen23-validation.json": {
+    "checks": [
+      [
+        "--demo",
+        "--smoke-test"
+      ],
+      [
+        "--check-entry"
+      ],
+      [
+        "--check-install"
+      ]
+    ]
+  },
+  "installer23-validation.json": {
+    "installed_launch": true,
+    "desktop_shortcut": true,
+    "entry": true,
+    "bundled_ai": true,
+    "uninstall": true,
+    "retained_user_data": true,
+    "separate_qa_registry": true,
+    "obsolete_model_removed": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "runtime_tag": "b11418",
+  "runtime_sha256": "19e10fed024c3c173e67141dcaf8fd595264d6e626d7b11f959a79df96a1fe03",
+  "runtime_url": "https://github.com/ggml-org/llama.cpp/releases/download/b11418/llama-b11418-bin-win-cpu-x64.zip",
+  "model_commit": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+  "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+  "model_size": 1280835840,
+  "model_repo": "unsloth/Qwen3.5-2B-GGUF",
+  "model_filename": "Qwen3.5-2B-Q4_K_M.gguf"
+}

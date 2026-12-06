@@ -1,0 +1,23 @@
+{
+  "installer": true,
+  "installed_startup": true,
+  "installed_ai": {
+    "ok": true,
+    "seconds": 5.92,
+    "result": {
+      "actions": [
+        {
+          "tool": "create_student",
+          "args": {
+            "name": "Install Test",
+            "instrument": "piano"
+          }
+        }
+      ],
+      "clarification": ""
+    }
+  },
+  "uninstall": true,
+  "userdata_preserved": true,
+  "registry_cleaned": true
+}

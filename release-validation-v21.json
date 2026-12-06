@@ -1,0 +1,52 @@
+{
+  "version": "1.11.0",
+  "schema": 13,
+  "date": "2026-10-12",
+  "unit_tests": 270,
+  "test_seconds": 43.94,
+  "lint": true,
+  "format": true,
+  "backend_load": {
+    "students": 5000,
+    "ledger_records": 15000,
+    "manager_balances_seconds": 0.0129,
+    "balance_major_per_student": 75,
+    "scope": "Synthetic backend calculation on one Windows machine, not a UI or network benchmark"
+  },
+  "features": [
+    "Independent weekdays and dated hours",
+    "Manager payment report inbox",
+    "Manual receipt confirmation",
+    "Shared payment allocation with DB guards"
+  ],
+  "limits": [
+    "One Windows machine, no clean VM/hardware matrix",
+    "Manager confirmation, no live banking connection",
+    "No student portal or multi-branch concurrent server infrastructure",
+    "Unsigned installer",
+    "Small AI model still requires review"
+  ],
+  "frozen21-validation.json": {
+    "checks": [
+      [
+        "--demo",
+        "--smoke-test"
+      ],
+      [
+        "--check-entry"
+      ],
+      [
+        "--check-install"
+      ]
+    ]
+  },
+  "installer21-validation.json": {
+    "installed_launch": true,
+    "desktop_shortcut": true,
+    "entry": true,
+    "bundled_ai": true,
+    "uninstall": true,
+    "retained_user_data": true,
+    "separate_qa_registry": true
+  }
+}

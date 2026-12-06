@@ -1,0 +1,57 @@
+{
+  "version": "1.12.0",
+  "schema": 14,
+  "date": "2026-10-17",
+  "unit_tests": 292,
+  "test_seconds": 48.15,
+  "lint": true,
+  "format": true,
+  "backend_load": {
+    "students": 5000,
+    "ledger_records": 15000,
+    "decisions": 10000,
+    "backend_snapshot_seconds": 0.1243,
+    "initial_page_and_events_seconds": 0.1615,
+    "initial_visible_rows": 80,
+    "load_more_rows": 160,
+    "search_matching_rows": 2,
+    "scope": "One synthetic Windows workstation, offscreen Qt. Includes page construction and event processing, excludes file parsing and model generation. No network/concurrency or universal latency guarantee."
+  },
+  "features": [
+    "Daily Conductor with evidence and per-account attention preferences",
+    "Actual timeline and direct class/profile/payment actions",
+    "As-of net balances and existing receipt allocation",
+    "Deterministic attention shortcut and historical lesson fee snapshots",
+    "Explicit absence/excused outcomes and two coordinated presets"
+  ],
+  "limits": [
+    "One Windows machine, no clean VM/hardware matrix",
+    "Manager confirmation, no live banking connection",
+    "No student portal or multi-branch concurrent server infrastructure",
+    "Unsigned installer",
+    "Small AI model still requires review"
+  ],
+  "frozen22-validation.json": {
+    "checks": [
+      [
+        "--demo",
+        "--smoke-test"
+      ],
+      [
+        "--check-entry"
+      ],
+      [
+        "--check-install"
+      ]
+    ]
+  },
+  "installer22-validation.json": {
+    "installed_launch": true,
+    "desktop_shortcut": true,
+    "entry": true,
+    "bundled_ai": true,
+    "uninstall": true,
+    "retained_user_data": true,
+    "separate_qa_registry": true
+  }
+}

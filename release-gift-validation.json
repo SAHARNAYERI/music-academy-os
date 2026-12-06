@@ -1,0 +1,10 @@
+{
+  "customer_request_ui": true,
+  "zero_amount": true,
+  "publisher_redemption_ui": true,
+  "signature_activation": true,
+  "months": 3,
+  "expires": "2027-01-05",
+  "original_codes_consumed": false,
+  "network_required": false
+}
