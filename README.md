@@ -1,5 +1,4 @@
 # Music Academy OS
-coming soon
 
 ![Music Academy OS — Sahar Nayeri](music-academy-os-banner.png)
 
